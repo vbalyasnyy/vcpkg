@@ -7558,7 +7558,7 @@
     },
     "onnxruntime": {
       "baseline": "1.32.0",
-      "port-version": 0
+      "port-version": 1
     },
     "oof": {
       "baseline": "2021-11-23",

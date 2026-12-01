@@ -5,9 +5,11 @@ if(VCPKG_TARGET_IS_OSX OR VCPKG_TARGET_IS_IOS)
     endif()
 endif()
 
+# Upstream microsoft/onnxruntime was made private; use a byte-identical mirror
+# until it is public again. See https://github.com/microsoft/vcpkg/issues/55189.
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
-    REPO microsoft/onnxruntime
+    REPO Bradley01429/onnxruntime
     REF "v${VERSION}"
     SHA512 214a3316d2850bbd565447c6d4e939ca7b32981865aa11b7b0b12dabeb600718a677bf3e09ae1e4faf9c51c6dd9112f7ca4fb6faa7408f2b39625b0b0c951f99
     PATCHES
